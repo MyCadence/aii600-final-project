@@ -34,7 +34,7 @@ The times are 7:00 pm Eastern. The submission is what has been pushed to `main` 
 
 - Proposal, 28 October. `PROPOSAL.md`, at most one page, with the three headings already in that file. The first entry in `decisions.md` records that choice and the alternative you set aside.
 - Preliminary results, 18 November. `analysis.ipynb` has the raw-data plot, the summary table, the split, one baseline, one model, and both held-out scores in the units of the decision. `decisions.md` has an entry for the split, the model, and the loss.
-- Final presentation, 9 December. `presentation.html` is the presentation. `decisions.md` runs from the proposal to the action on the first content slide. The repository meets `CHECKLIST.md`. The talk is that night, 7:30 to 10:15 pm. Three minutes, the same length for one person and for a group.
+- Final presentation, 2 December. `presentation.html` is the presentation. `decisions.md` runs from the proposal to the action on the first content slide. The repository meets `CHECKLIST.md`. The talk is that night, 7:30 to 10:15 pm. Three minutes, the same length for one person and for a group.
 
 A late push still gets a comment, and the issue says it was late. The checkpoints have no separate points. If `main` is not on GitHub when you are scheduled to present, that slot waits until it is, and no later than 16 December.
 

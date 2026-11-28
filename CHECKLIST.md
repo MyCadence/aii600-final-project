@@ -24,6 +24,8 @@ Tick every line that the pushed `main` covers. A line you cannot tick needs one 
 
 - [x] Every prediction carries a standard error, an interval, or a predictive distribution.
 - [ ] The error is measured out of sample, and you say how it grows as the forecast moves further from the data.
+
+Scope note: All predictions use one Friday 13Z issue cycle, so this analysis cannot estimate how error changes at longer forecast lead times.
 - [x] Residuals plotted against time or against the prediction, and a statement of whether the error looks like noise or like bias.
 
 ## 5. Decision
@@ -45,13 +47,17 @@ Tick every line that the pushed `main` covers. A line you cannot tick needs one 
 ## 7. Communicate
 
 - [ ] `presentation.html` is a title slide plus the action, the reason, the risk with a number, and the value of being less wrong. It was rendered from `presentation.qmd` after the last edit to that file.
+
+Presentation note: The presentation files are being prepared; check this item after both are added to `main`.
 - [x] The key effects are in plain language and in real units.
 - [x] The limits: where the model should not be trusted, what was assumed, and what you would do with more time or data.
 
 ## Repository
 
 - [x] Names and GitHub usernames are in `README.md`.
-- [x] A group reached `main` through pull requests, and each request names a `decisions.md` entry.
+- [ ] A group reached `main` through pull requests, and each request names a `decisions.md` entry.
+
+Solo-project note: This is a solo project, so the README permits direct commits to `main` instead of a group pull request.
 - [x] `requirements.txt` pins the packages, and `.python-version` is the interpreter that ran the notebook. An R project uses `renv.lock` instead, which records the R version.
 - [x] The `data` release holds the data files, or `data/README.md` gives the command that downloads them from the source. Each file has a SHA-256 there, and the notebook checks it. The notebook on `main` was run from the top and committed with its outputs. Secrets and fitted weights are not in git.
 - [x] The split entry in `decisions.md` records the cutoff date, or the seed and the fraction.
