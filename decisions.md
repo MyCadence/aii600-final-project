@@ -22,3 +22,10 @@ This file is the history of the project. Append an entry when a choice changes t
 * Split and model. Keep the chronological cutoff because the decision is about future Saturdays; a random split could let later weather inform a past forecast. Use the two-input L2 logistic calibration as a small, interpretable adjustment to the training-rate baseline. Revisit if held-out calibration, a new NBM version, or more local observations change the decision.
 * Loss. The rule compares $150 rent with p x $27 x n of expected loss without a canopy. At n=8, a missed wet report costs $216 and a dry-report rental costs $150; these remain illustrative gross-revenue assumptions, not organizer-specific costs.
 * Reproducibility. Simulation seed 6002; training/held-out bootstrap seed 20261118. The bootstrap assumes independent Saturdays and does not represent NBM version shifts, proxy error, or future weather.
+
+## 2026-11-28: Complete and package the final presentation
+
+* Decision. Publish the five-slide Quarto deck from `presentation.qmd` as `presentation.html`, with the resized figures and companion `presentation_files/` assets on `main`.
+* Why. Keeping the HTML linked to its supporting files makes the deck smaller while preserving the same slides and figures. The HTML must stay with `presentation.css`, `fig/`, and `presentation_files/` to open correctly. The analysis uses one Friday 13Z issue cycle, so the project does not estimate how error changes at longer forecast lead times; that limit remains documented in `CHECKLIST.md`.
+* Alternative. Embed every resource in one standalone HTML file. I set that aside because it made the output much larger without changing the slide content.
+* Revisit. If the talk must run offline from a single file, render a standalone copy and verify it with all embedded resources.
