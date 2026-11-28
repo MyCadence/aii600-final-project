@@ -2,6 +2,11 @@
 
 Tick every line that the pushed `main` covers. A line you cannot tick needs one sentence saying why. This file is the list that counts. The ticks on the lab page do not.
 
+
+## Final submission status
+
+The presentation and supporting files are on `main` for the 2 December 2026 defense. The lead-time comparison remains unmeasured because the project uses one Friday 13Z issue cycle; the solo-project note below explains why the group pull-request item does not apply.
+
 ## 1. Question
 
 - [x] The question is one sentence, then one quantity with units and a time window.
