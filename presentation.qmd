@@ -3,9 +3,9 @@ title: "Should a Fairfax yoga class rent a canopy for a rain forecast?"
 author: "Arron Birhanu | AII-600"
 format:
   revealjs:
-    theme: simple
+    theme: serif
     css: presentation.css
-    embed-resources: true
+    embed-resources: false
     self-contained-math: true
     slide-number: true
     width: 1280
