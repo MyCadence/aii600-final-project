@@ -1,5 +1,9 @@
 # AII 600 final project
 
+## Project status
+
+The final project materials are complete on `main` and ready for the live defense on 2 December 2026. The single-issue-cycle lead-time limitation is documented in `CHECKLIST.md`.
+
 Fork this repository once per project. The fork tracks the code and the documents. The documents are the proposal, the presentation, and `decisions.md`, which is the history of what was done and why.
 
 Follow the [final project lab](https://vsokolov.org/labs/final-project-lab.html) from the question through the decision to the short presentation. The strawberry harvest on that page is the worked example. Your project is your own hypothesis, your own data, and a decision someone will make differently because of the model. `CHECKLIST.md` is the lab's "In your project" boxes. The ticks on the lab page are saved in that browser only. `CHECKLIST.md` is the list that counts.
