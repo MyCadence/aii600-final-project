@@ -1,3 +1,5 @@
+Warning: fs was declared with const; use let for reassignable variables.
+Warning: s was declared with const; use let for reassignable variables.
 # Decisions
 
 This file is the history of the project. Append an entry when a choice changes the work: the quantity, the data, the split, the model, the loss, or the action. Leave old entries in place. A later entry can reverse an earlier one. If a result depends on a random draw, record the seed under Why. The split entry records the cutoff date, or the seed and the fraction. The pull request that merges the code names this entry.
@@ -29,3 +31,7 @@ This file is the history of the project. Append an entry when a choice changes t
 * Why. Keeping the HTML linked to its supporting files makes the deck smaller while preserving the same slides and figures. The HTML must stay with `presentation.css`, `fig/`, and `presentation_files/` to open correctly. The analysis uses one Friday 13Z issue cycle, so the project does not estimate how error changes at longer forecast lead times; that limit remains documented in `CHECKLIST.md`.
 * Alternative. Embed every resource in one standalone HTML file. I set that aside because it made the output much larger without changing the slide content.
 * Revisit. If the talk must run offline from a single file, render a standalone copy and verify it with all embedded resources.
+
+## 2026-11-30: Match the supplied Google Slides design
+
+* Reproduction. Used Codex to convert the supplied five-page Google Slides PDF to 240-dpi PNGs, use them as Quarto slide artwork, and render the HTML; on-slide text is rasterized, so visual edits must start from the slide source.

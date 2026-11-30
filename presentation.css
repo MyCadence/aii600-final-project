@@ -1,211 +1,64 @@
-/* Colors and hierarchy adapted from the supplied Google Slides PDF. */
+Warning: fs was declared with const; use let for reassignable variables.
+Warning: s was declared with const; use let for reassignable variables.
+/* Keep the supplied Google Slides artwork at its original 16:9 layout. */
 .reveal-viewport {
   background: #e8e8e8;
 }
 
 .reveal {
-  color: #111111;
+  background: transparent;
   font-family: Arial, Helvetica, sans-serif;
-  font-size: 25px;
+}
+
+.reveal .slides {
+  height: 720px !important;
+  width: 1280px !important;
 }
 
 .reveal .slides section {
   box-sizing: border-box;
-  padding: 0.18em 0.3em;
+  height: 720px !important;
+  margin: 0 !important;
+  overflow: hidden;
+  padding: 0 !important;
   text-align: left;
+  width: 1280px !important;
 }
 
+/* Keep slide names available to assistive technology without changing the design. */
 .reveal .slides section > h2 {
-  margin: 0 0 0.38em;
-  color: #080808;
-  font-family: Arial, Helvetica, sans-serif;
-  font-size: 1.72em;
-  font-weight: 700;
-  letter-spacing: 0.045em;
-  line-height: 1;
-  text-align: center;
-  text-transform: uppercase;
-}
-
-.reveal .title-slide {
-  align-items: flex-start;
-  background: #fbfbfb;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  padding: 0.65em 0.9em;
-  text-align: left;
-}
-
-.reveal .title-slide::before {
-  background: linear-gradient(90deg, #d8d8d8 0 22%, #ffffff 22% 43%, #bee8fb 43% 64%, #d1f78c 64% 82%, #d8d8d8 82% 100%);
-  content: "";
-  height: 0.28em;
-  left: 0;
+  clip: rect(0, 0, 0, 0);
+  clip-path: inset(50%);
+  height: 1px;
+  margin: -1px;
+  overflow: hidden;
   position: absolute;
-  right: 0;
-  top: 0;
+  white-space: nowrap;
+  width: 1px;
 }
 
-.reveal .title-slide h1 {
-  color: #090909;
-  font-family: Georgia, "Times New Roman", serif;
-  font-size: 2.55em;
-  font-weight: 400;
-  line-height: 1.12;
-  margin: 0 0 0.55em;
-  max-width: 11em;
-  text-align: left;
-}
-
-.reveal .title-slide .subtitle {
-  border-top: 2px solid #222222;
-  color: #333333;
-  font-size: 0.88em;
-  margin-top: 0.3em;
-  padding-top: 0.65em;
+.slide-image-wrap {
+  height: 100%;
+  inset: 0;
+  margin: 0 !important;
+  padding: 0 !important;
+  position: absolute;
   width: 100%;
 }
 
-.reveal .title-slide .quarto-title-authors {
-  align-self: flex-end;
-  color: #222222;
-  font-size: 0.84em;
-  margin-top: 1.5em;
+.slide-image-wrap > p {
+  height: 100%;
+  margin: 0 !important;
 }
 
-.reveal .content-panel {
-  background: #ffffff;
-  border-radius: 0.55em;
-  box-sizing: border-box;
-  color: #111111;
-  margin: 0.12em 0.1em 0.45em;
-  padding: 0.62em 0.85em;
-}
-
-.reveal .blue-panel {
-  background: #bce5f8;
-}
-
-.reveal .panel-label {
-  background: #f8c5dc;
-  border-radius: 2em;
-  color: #111111;
-  display: inline-block;
-  font-family: Georgia, "Times New Roman", serif;
-  font-size: 1.08em;
-  font-weight: 700;
-  margin: 0 0 0.48em;
-  padding: 0.12em 0.9em 0.16em;
-  min-width: 8em;
-}
-
-.reveal .content-panel p {
-  font-size: 0.77em;
-  line-height: 1.28;
-  margin: 0.35em 0;
-}
-
-.reveal .content-panel .small-copy {
-  font-size: 0.64em;
-  line-height: 1.2;
-}
-
-.reveal .workflow-figure {
+.reveal .slides section img.slide-art {
+  border: 0;
+  box-shadow: none;
   display: block;
-  height: auto;
-  margin: 0.24em auto 0;
-  max-height: 36vh;
-  object-fit: contain;
-  width: 96%;
-}
-
-.reveal .columns {
-  align-items: stretch;
-  gap: 0.25em;
-  margin: 0;
-}
-
-.reveal .columns > .column {
-  padding: 0;
-}
-
-.reveal .score-table {
-  border-collapse: collapse;
-  font-size: 0.61em;
-  line-height: 1.1;
-  margin: 0.45em 0 0.2em;
-  width: 100%;
-}
-
-.reveal .score-table th,
-.reveal .score-table td {
-  border-bottom: 1px solid #78909a;
-  padding: 0.32em 0.3em;
-  text-align: left;
-  vertical-align: middle;
-}
-
-.reveal .score-table th:not(:first-child),
-.reveal .score-table td:not(:first-child) {
-  text-align: right;
-}
-
-.reveal .calibration-figure {
-  display: block;
-  height: auto;
-  margin: 0.15em auto;
-  max-height: 70vh;
-  object-fit: contain;
-  width: 100%;
-}
-
-.reveal .compact-list {
-  font-size: 0.69em;
-  line-height: 1.2;
-  margin: 0.1em 0 0.05em 1em;
-}
-
-.reveal .compact-list li {
-  margin: 0.22em 0;
-}
-
-.reveal .residual-figure {
-  display: block;
-  height: auto;
-  margin: 0.12em auto 0;
-  max-height: 39vh;
-  object-fit: contain;
-  width: 94%;
-}
-
-.reveal .value-panel {
-  min-height: 9.4em;
-}
-
-.reveal .headline-metric {
-  font-size: 1.08em !important;
-  line-height: 1.14 !important;
-  margin-top: 0.15em !important;
-}
-
-.reveal .interval {
-  font-size: 1.36em !important;
-  font-weight: 700;
-  line-height: 1.12 !important;
-  margin: 0.55em 0 !important;
-}
-
-.reveal .interval span {
-  font-size: 0.62em;
-  font-weight: 400;
-}
-
-.reveal .bottom-note {
-  background: #ffffff;
-  border-radius: 0.5em;
-  font-size: 0.62em;
-  line-height: 1.2;
-  margin: 0.16em 0.1em 0;
-  padding: 0.5em 0.75em;
+  height: 100% !important;
+  margin: 0 !important;
+  max-height: none !important;
+  max-width: none !important;
+  object-fit: fill;
+  width: 100% !important;
 }
