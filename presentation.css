@@ -1,5 +1,3 @@
-Warning: fs was declared with const; use let for reassignable variables.
-Warning: s was declared with const; use let for reassignable variables.
 /* Keep the supplied Google Slides artwork at its original 16:9 layout. */
 .reveal-viewport {
   background: #e8e8e8;
