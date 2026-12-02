@@ -18,7 +18,7 @@ format:
 ## Title slide
 
 <div class="slide-image-wrap">
-  <img class="slide-art" src="fig/google-slides/slide-1.png" alt="Title slide: Should a Fairfax yoga class rent a canopy (tent) for a rain forecast? Arron Birhanu, AII-600." />
+  <img class="slide-art" src="fig/google-slides/slide-1.png?v=660d4ec" alt="Title slide: Should a Fairfax yoga class rent a canopy (tent) for a rain forecast? Arron Birhanu, AII-600." />
 </div>
 
 ::: {.notes}
@@ -28,7 +28,7 @@ I’m Arron Birhanu. I looked at an illustrative Fairfax Saturday yoga decision:
 ## Action
 
 <div class="slide-image-wrap">
-  <img class="slide-art" src="fig/google-slides/slide-2.png" alt="Action slide with the wet-report target, the 69.4 percent rental rule for eight attendees, the Saturday class scope, and a data-to-decision workflow." />
+  <img class="slide-art" src="fig/google-slides/slide-2.png?v=660d4ec" alt="Action slide with the wet-report target, the 69.4 percent rental rule for eight attendees, the Saturday class scope, and a data-to-decision workflow." />
 </div>
 
 ::: {.notes}
@@ -38,7 +38,7 @@ The measured target is whether CoCoRaHS reports at least 0.01 inches in its 24-h
 ## Reason
 
 <div class="slide-image-wrap">
-  <img class="slide-art" src="fig/google-slides/slide-3.png" alt="Reason slide: fit on 189 earlier Saturdays, test on 33 later Saturdays, compare model and baseline Brier scores and mean costs, with held-out calibration plot and uncertainty intervals." />
+  <img class="slide-art" src="fig/google-slides/slide-3.png?v=660d4ec" alt="Reason slide: fit on 189 earlier Saturdays, test on 33 later Saturdays, compare model and baseline Brier scores and mean costs, with held-out calibration plot and uncertainty intervals." />
 </div>
 
 ::: {.notes}
@@ -48,7 +48,7 @@ I fit an L2-regularized logistic calibration using 189 earlier Saturdays, then t
 ## Risk
 
 <div class="slide-image-wrap">
-  <img class="slide-art" src="fig/google-slides/slide-4.png" alt="Risk slide: a missed wet report puts 216 dollars of gross revenue at risk, renting before a dry report costs 150 dollars, with proxy, assumption, and small-test limitations plus residual plots." />
+  <img class="slide-art" src="fig/google-slides/slide-4.png?v=660d4ec" alt="Risk slide: a missed wet report puts 216 dollars of gross revenue at risk, renting before a dry report costs 150 dollars, with proxy, assumption, and small-test limitations plus residual plots." />
 </div>
 
 ::: {.notes}
@@ -58,7 +58,7 @@ The decision errors have different costs. If we rent and the daily report is dry
 ## Values
 
 <div class="slide-image-wrap">
-  <img class="slide-art" src="fig/google-slides/slide-5.png" alt="Values slide: estimated average savings of 9 dollars and 45 cents per Saturday, 312 dollars over 33 test dates, with a 95 percent interval that includes a possible loss." />
+  <img class="slide-art" src="fig/google-slides/slide-5.png?v=660d4ec" alt="Values slide: estimated average savings of 9 dollars and 45 cents per Saturday, 312 dollars over 33 test dates, with a 95 percent interval that includes a possible loss." />
 </div>
 
 ::: {.notes}

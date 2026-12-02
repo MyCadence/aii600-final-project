@@ -136,7 +136,7 @@
 <section id="title-slide" class="slide level2 center">
 <h2>Title slide</h2>
 <div class="slide-image-wrap">
-<p><img class="slide-art" src="fig/google-slides/slide-1.png" alt="Title slide: Should a Fairfax yoga class rent a canopy (tent) for a rain forecast? Arron Birhanu, AII-600."></p>
+<p><img class="slide-art" src="fig/google-slides/slide-1.png?v=660d4ec" alt="Title slide: Should a Fairfax yoga class rent a canopy (tent) for a rain forecast? Arron Birhanu, AII-600."></p>
 </div>
 <aside class="notes">
 <p>I’m Arron Birhanu. I looked at an illustrative Fairfax Saturday yoga decision: whether a forecast should change the choice to rent a canopy. The project predicts the next-morning CoCoRaHS daily report, not rain specifically during the two-hour class. I’ll show the rule, the held-out test, the risks, and what the estimated savings mean.</p>
@@ -155,7 +155,7 @@
 <section id="action" class="slide level2">
 <h2>Action</h2>
 <div class="slide-image-wrap">
-<p><img class="slide-art" src="fig/google-slides/slide-2.png" alt="Action slide with the wet-report target, the 69.4 percent rental rule for eight attendees, the Saturday class scope, and a data-to-decision workflow."></p>
+<p><img class="slide-art" src="fig/google-slides/slide-2.png?v=660d4ec" alt="Action slide with the wet-report target, the 69.4 percent rental rule for eight attendees, the Saturday class scope, and a data-to-decision workflow."></p>
 </div>
 <aside class="notes">
 <p>The measured target is whether CoCoRaHS reports at least 0.01 inches in its 24-hour report ending Sunday morning. The Saturday 7 to 9 p.m. class is the setting, not the period being scored. For eight attendees, the no-canopy gross revenue at risk under our example is 8 times 27 dollars, or 216 dollars, if the report is wet. Renting costs 150 dollars. The break-even probability is 150 divided by 216, or 69.44 percent. Rent only above that threshold, because at the threshold the two expected costs are equal.</p>
@@ -174,7 +174,7 @@
 <section id="reason" class="slide level2">
 <h2>Reason</h2>
 <div class="slide-image-wrap">
-<p><img class="slide-art" src="fig/google-slides/slide-3.png" alt="Reason slide: fit on 189 earlier Saturdays, test on 33 later Saturdays, compare model and baseline Brier scores and mean costs, with held-out calibration plot and uncertainty intervals."></p>
+<p><img class="slide-art" src="fig/google-slides/slide-3.png?v=660d4ec" alt="Reason slide: fit on 189 earlier Saturdays, test on 33 later Saturdays, compare model and baseline Brier scores and mean costs, with held-out calibration plot and uncertainty intervals."></p>
 </div>
 <aside class="notes">
 <p>I fit an L2-regularized logistic calibration using 189 earlier Saturdays, then tested it on 33 later Saturdays the model did not train on. Ten of those held-out reports were wet. The model uses two Friday 13Z NBM half-day probabilities to estimate the chance of a wet daily report. The chart groups the 33 predictions by probability and compares each group’s average predicted probability with its observed wet fraction. The Brier score fell from 0.214 for the training-rate baseline to 0.094 for the model. The held-out mean decision cost at eight attendees also fell from 65 dollars and 45 cents to 56 dollars per Saturday. These costs are retrospective averages under our simplified scenario.</p>
@@ -193,7 +193,7 @@
 <section id="risk" class="slide level2">
 <h2>Risk</h2>
 <div class="slide-image-wrap">
-<p><img class="slide-art" src="fig/google-slides/slide-4.png" alt="Risk slide: a missed wet report puts 216 dollars of gross revenue at risk, renting before a dry report costs 150 dollars, with proxy, assumption, and small-test limitations plus residual plots."></p>
+<p><img class="slide-art" src="fig/google-slides/slide-4.png?v=660d4ec" alt="Risk slide: a missed wet report puts 216 dollars of gross revenue at risk, renting before a dry report costs 150 dollars, with proxy, assumption, and small-test limitations plus residual plots."></p>
 </div>
 <aside class="notes">
 <p>The decision errors have different costs. If we rent and the daily report is dry, the scenario costs 150 dollars. If we skip the canopy and the report is wet, 216 dollars in gross revenue is at risk. That 216 dollars is not verified profit or cancellation loss. The daily report can be wet because of rain outside class, and one volunteer gauge about 14 kilometers from the NBM forecast station cannot represent all of Fairfax. The test has only 33 Saturdays. Its negative mean residual suggests average overprediction in this sample, but the data are too limited to separate lasting bias from sample variation or forecast-version changes.</p>
@@ -212,7 +212,7 @@
 <section id="values" class="slide level2">
 <h2>Values</h2>
 <div class="slide-image-wrap">
-<p><img class="slide-art" src="fig/google-slides/slide-5.png" alt="Values slide: estimated average savings of 9 dollars and 45 cents per Saturday, 312 dollars over 33 test dates, with a 95 percent interval that includes a possible loss."></p>
+<p><img class="slide-art" src="fig/google-slides/slide-5.png?v=660d4ec" alt="Values slide: estimated average savings of 9 dollars and 45 cents per Saturday, 312 dollars over 33 test dates, with a 95 percent interval that includes a possible loss."></p>
 </div>
 <aside class="notes">
 <p>The point estimate suggests a saving of 9 dollars and 45 cents per Saturday, or 312 dollars over the 33 held-out dates. But the paired bootstrap 95 percent interval runs from a loss of 7 dollars and 49 cents to a saving of 22 dollars per Saturday. It includes zero, so the project does not establish reliable savings. The model cost less than the baseline on seven dates, tied on 25, and cost more on one. At eight attendees it recommended eight rentals, while the training-rate baseline recommended none. The right conclusion is that the model improved the held-out scores, while its practical value remains uncertain. Actual attendance, net margin, rental fees, and the class cancellation policy could change the decision.</p>
